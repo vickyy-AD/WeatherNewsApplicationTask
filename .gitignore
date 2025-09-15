@@ -68,3 +68,7 @@ android/app/src/main/assets/index.android.bundle.map
 
 # Explicitly ignore generated debug APK
 android/app/build/outputs/apk/debug/app-debug.apk
+
+# Ignore build outputs
+android/app/build/
+*.apk
